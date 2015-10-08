@@ -91,7 +91,10 @@ Successfully executed in 0:00 m.
 [1|status 
 Query executed and displayed 3 rows in 0 min. 2 sec 404 msec.
 ```
-
+###### Exit exareme console
+```bash
+mterm> .quit
+```
 ##### Stop 
 ```bash
 $ ./bin/exareme-admin.sh --stop
@@ -100,7 +103,6 @@ $ ./bin/exareme-admin.sh --stop
 ```bash
 $ ./bin/exareme-admin.sh --kill
 ```
-
 
 
 
