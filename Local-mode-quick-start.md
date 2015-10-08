@@ -57,7 +57,7 @@ Enter SQL statements terminated with a ";"
 mterm>
 ```
 ###### Create a table containing integers from 1 to 100. 
-Your database will be located at `/tmp/db`.
+In this example your database directory will be `/tmp/db`.
 ```bash
 mterm> exaquery db:/tmp/db distributed create table test as select * from range(100);
 Proc: 100 % Data: 200 % Errors: 0
