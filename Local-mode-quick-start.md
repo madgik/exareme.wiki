@@ -23,14 +23,14 @@ $ cd ~/exareme
 ```
 
 ## Configure
-Make sure ~/exareme/etc/exareme/master file containing your localhost ip 127.0.0.1 and  ~/exareme/etc/exareme/workers is empty by running:
+Make sure `~/exareme/etc/exareme/master` file containing your localhost ip `127.0.0.1` and  `~/exareme/etc/exareme/workers` is empty by running:
 ```bash
 $ echo "127.0.0.1" > ~/exareme/etc/exareme/master
 $ echo "" > ~/exareme/etc/exareme/worker
 ```
 
 ## Running Exareme
-In ~/exareme/bin directory, you can find the exareme-admin.sh script which is responsible for the administration tasks.<br>
+In `~/exareme/bin` directory, you can find the exareme-admin.sh script which is responsible for the administration tasks.<br>
 ```bash
 $ cd ~/exareme
 ```
