@@ -4,7 +4,7 @@
 ```bash
 sudo apt-get install openjdk-7-jdk
 ```
-* Python 2.7, it is probably allready installed in your system. You can verify it by running:
+* Python 2.7, it is probably allready installed in your system. You can verify that by running:
 ```bash
 $ python --version
 Python 2.7.6
@@ -92,11 +92,11 @@ Successfully executed in 0:00 m.
 Query executed and displayed 3 rows in 0 min. 2 sec 404 msec.
 ```
 
-###### Stop
+##### Stop 
 ```bash
 $ ./bin/exareme-admin.sh --stop
 ```
-###### Kill, WARNING this will kill all you java and python processes! 
+##### Kill, WARNING this will kill all you java and python processes! 
 ```bash
 $ ./bin/exareme-admin.sh --kill
 ```
