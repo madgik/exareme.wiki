@@ -68,7 +68,7 @@ Successfully executed in 0:00 m.
 Query executed and displayed 3 rows in 0 min. 2 sec 440 msec.
 ```
 
-###### Show table
+###### Display records of table
 ```bash
 mterm> exaresult db:/tmp/db test;
 1
