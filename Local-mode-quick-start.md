@@ -15,7 +15,7 @@ $ sudo apt-get install python-apsw
 ```
 
 ## Installing from tarball
-* After installing the software dependencies you can unpack the tarball by executing :<br>
+After installing the software dependencies you can unpack the tarball by executing :<br>
 ```bash
 $ mkdir ~/exareme
 $ tar xf exareme-*tar.gz -C ~/exareme
