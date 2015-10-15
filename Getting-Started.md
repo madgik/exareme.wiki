@@ -101,4 +101,10 @@ mterm> exaqueryscript ‘db:/path/to/db’ file ‘/path/to/queries/q6.sql’;
 $ ./bin/exareme-admin.sh --console
 mterm> select * from (exaresult ‘db:/path/to/db’ q6_result) limit 2;
 ```
-  
+## Development
+* Requires
+ - JDK 1.7+
+ - maven 3.0+
+* Building
+ - CLONE master branch.
+ - RUN "mvn clean install -Pmultiarch -DskipTests=true" create a tarball (exareme-*.tar.gz) ready for production intallation.
