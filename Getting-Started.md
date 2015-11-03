@@ -107,4 +107,4 @@ mterm> select * from (exaresult ‘db:/path/to/db’ q6_result) limit 2;
  - maven 3.0+
 * Building
  - CLONE dev branch.
- - RUN "mvn clean install -Pmultiarch -DskipTests=true" create a tarball (exareme-*.tar.gz) ready for production intallation.
+ - RUN "mvn clean install -Pmultiarch -DskipTests=true" create a tarball (exareme/exareme-distribution/target/exareme-*.tar.gz) ready for production intallation.
