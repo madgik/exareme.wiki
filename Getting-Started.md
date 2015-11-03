@@ -2,6 +2,16 @@
 * JDK 1.7, Python 2.7, APSW 3.8 (http://rogerbinns.github.io/apsw/).
 * Passwordless ssh.
 
+The master branch contains the latest stable version of exareme prebuilt and ready to install, if you have downloaded the tar from the master branch you can skip the next section (Development). 
+The dev branch contains all the newest features of exareme. If you want to install this version of exareme that dev has you need to build it. You can build it and get the tar by following the instructions of the next section.
+ 
+## Development
+* Requires
+ - maven 3.0+
+* Build
+ - CLONE dev branch.
+ - RUN "mvn clean install -Pmultiarch -DskipTests=true" create a tarball (exareme/exareme-distribution/target/exareme-*.tar.gz) ready for production intallation.
+
 ## Installing from tarball
 * After installing the software dependencies you can unpack the tarball by executing :<br>
 ```bash
@@ -101,10 +111,3 @@ mterm> exaqueryscript ‘db:/path/to/db’ file ‘/path/to/queries/q6.sql’;
 $ ./bin/exareme-admin.sh --console
 mterm> select * from (exaresult ‘db:/path/to/db’ q6_result) limit 2;
 ```
-## Development
-* Requires
- - JDK 1.7+
- - maven 3.0+
-* Building
- - CLONE dev branch.
- - RUN "mvn clean install -Pmultiarch -DskipTests=true" create a tarball (exareme/exareme-distribution/target/exareme-*.tar.gz) ready for production intallation.
