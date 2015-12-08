@@ -1,0 +1,2 @@
+The master of an Exareme cluster creates and uses a registry (stored in a sqlite .db file) that contains information about the tables and partitions stored in the worker nodes.
+This db file can be found in the path that the Exareme database is stored (the path is specified when a query is submitted).
