@@ -6,9 +6,9 @@ Content Type should be application/x-www-form-uriencoded
 
 The request contains a form with the following values:
 
--- db: <path to db>
+-- db: path to db
 
--- query: <query or queries>
+-- query: query or queries
 
 
 With the following request you can get the execution query plan:
