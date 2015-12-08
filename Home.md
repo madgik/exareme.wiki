@@ -3,3 +3,7 @@
 * [Running exareme in distributed mode] (https://github.com/madgik/exareme/wiki/Running-exareme-in-distributed-mode)
 * [Style guide] (https://github.com/madgik/exareme/wiki/Style-Guide)
 * [Support] (https://groups.google.com/forum/#!forum/exareme-support)
+* [Exareme Registry] (https://github.com/madgik/exareme/wiki/Exareme-Registry)
+* [Get the Execution Plan from Exareme] (https://github.com/madgik/exareme/wiki/Get-the-Execution-Plan-from-exareme)
+* [DFL examples] (https://github.com/madgik/exareme/wiki/DFL-examples)
+* [REST API] (https://github.com/madgik/exareme/wiki/Rest-api)
