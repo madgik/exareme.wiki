@@ -9,8 +9,8 @@ A POST request is used to perform any of the tasks described in **Functionality*
 * Exareme listens on port 9090
 * ** Content Type** should be _application/x-www-form-uriencoded_
 * Every request should contain a form with the following values:
-** **db** : path to the database
-** **query** : the ExaDFL query
+.. **db** : path to the database
+.. **query** : the ExaDFL query
 
 ## Example
 Exareme on its default settings listen on port 9090.
