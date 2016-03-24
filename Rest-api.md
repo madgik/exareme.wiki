@@ -14,7 +14,7 @@ A POST request is used to perform any of the tasks described in **Functionality*
   * **mode** : _json _or _viz_ (applicable on when requesting the execution plan from Exareme
 
 ##Endpoints
-* <ip>:9090/query/ : to perform a query 
+* \<ip\>:9090/query/ : to perform a query 
 * <ip>:9090/explain/ : to request the execution plan from Exareme
 
 ##Example
