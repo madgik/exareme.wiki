@@ -19,10 +19,25 @@ A POST request is used to perform any of the tasks described in **Functionality*
 * http://\<ip\>:9090/explain/ : to request the execution plan from Exareme
 
 ##Example
-1. Select your favorite REST client. The following screenshots are from Andvanced REST client addon from chrome.
-2. Issue a ExaDFL query.
+1. Select your favorite REST client. The following screenshots are from Advanced REST client add-on from chrome.
+  
+2. Issue a ExaDFL query. 
+  * endpoint: http://\<ip\>:9090/query/
+  * **Content Type** should be _application/x-www-form-uriencoded_
+  * db: /tmp/db
+  * query : create distributed table example_table as select * from range(100);
+  
+3. Retrieve the contents of a table.
+  * endpoint: http://\<ip\>:9090/table/
+  * **Content Type** should be _application/x-www-form-uriencoded_
+  * db: /tmp/db
+  * query : example_table
 
-3.Retrieve the contents of a table.
+4. Drop table
+  * endpoint: http://\<ip\>:9090/query/
+  * **Content Type** should be _application/x-www-form-uriencoded_
+  * db: /tmp/db
+  * query : distributed drop table example_table;
 
 
 ##Notes
