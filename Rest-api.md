@@ -25,17 +25,21 @@ A POST request is used to perform any of the tasks described in **Functionality*
   * endpoint: http://\<ip\>:9090/query/
   * db: /tmp/db
   * query : create distributed table example_table as select * from range(100);
+
 ![](https://raw.githubusercontent.com/madgik/exareme/dev/images/query_REST.png)
   
 3. Retrieve the contents of a table.
   * endpoint: http://\<ip\>:9090/table/
   * db: /tmp/db
   * query : example_table
+
 ![](https://raw.githubusercontent.com/madgik/exareme/dev/images/table_result_REST.png)
+
 4. Drop table
   * endpoint: http://\<ip\>:9090/query/
   * db: /tmp/db
   * query : distributed drop table example_table;
+
 ![](https://raw.githubusercontent.com/madgik/exareme/dev/images/drop_REST.png)
 
 
