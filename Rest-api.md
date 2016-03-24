@@ -7,7 +7,7 @@ Through our REST API a user is able to:
 ##Settings
 A POST request is used to perform any of the tasks described in **Functionality**. 
 * Exareme listens on port 9090
-* ** Content Type** should be _application/x-www-form-uriencoded_
+* **Content Type** should be _application/x-www-form-uriencoded_
 * Every request should contain a form with the following values:
   * **db** : path to the database
   * **query** : the ExaDFL query
