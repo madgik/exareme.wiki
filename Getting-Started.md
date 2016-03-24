@@ -52,7 +52,7 @@ $ ./bin/exareme-admin.sh --uninstall #You can skip it in local mode.
 ```
 
 ## Executing Queries
-* In order to execute exareme queries you can use either our jdbc driver or the console. By executing `./bin/exareme-admin.sh --console` a madis console will be prompt along with some exa-like operators  available.
+* In order to execute exareme queries you can use our jdbc driver or the console or our [REST]  (https://github.com/madgik/exareme/wiki/Rest-api) API. By executing `./bin/exareme-admin.sh --console` a madis console will be prompt along with some exa-like operators  available.
   * exaquery 		- submit an EXADFL query.
   * exaqueryscript	- submit an EXADFL queryscript.
   * exaresult		- returns result table.
