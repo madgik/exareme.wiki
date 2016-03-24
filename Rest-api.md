@@ -1,4 +1,7 @@
-You can use a http requests to request the execution plan from exareme or submit queries
+You can use our REST API: 
+* to request the execution plan from Exareme
+* submit queries
+* retrieve results
 
 Exareme on its default settings listen on port 9090.
 
