@@ -15,22 +15,14 @@ A POST request is used to perform any of the tasks described in **Functionality*
 
 ##Endpoints
 * \<ip\>:9090/query/ : to perform a query 
-* <ip>:9090/explain/ : to request the execution plan from Exareme
+* \<ip\>:9090/explain/ : to request the execution plan from Exareme
 
 ##Example
-Exareme on its default settings listen on port 9090.
+1. Select your favorite REST client. The following screenshots are from Andvanced REST client addon from chrome.
+2. Issue a ExaDFL query.
 
-With the following request you can get the execution query plan:
+3.Retrieve the contents of a table.
 
-URL: http://localhost:9090/query/
-
-
-
-With the following request you can submit queries:
-
-URL: http://localhost:9090/explain/
-
--- mode: json or viz
 
 ##Notes
 The explain endpoint when used with the _viz_ mode returns a html page that shows a graphic representation of the execution plan, same colors represent same workers.
