@@ -13,7 +13,7 @@ A POST request is used to perform any of the tasks described in **Functionality*
   * **query** : the ExaDFL query/script
   * **mode** : _json _or _viz_ (applicable on when requesting the execution plan from Exareme
 
-Note: an ExaDFL script can contain more than one queries separated by semi-column (;). All queries but one must produce temporary tables.
+Note: an ExaDFL script can contain more than one queries separated by semi-column (;). At most one table can have as output a non temporary table.
 
 ##Endpoints
 * http://\<ip\>:9090/query/ : to perform a query 
