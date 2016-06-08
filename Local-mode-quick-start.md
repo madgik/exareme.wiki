@@ -99,7 +99,7 @@ mterm> .quit
 ```bash
 $ ./bin/exareme-admin.sh --stop
 ```
-##### Kill, WARNING this will kill all you java and python processes! 
+##### Kill, WARNING this will kill all your java and python processes! 
 ```bash
 $ ./bin/exareme-admin.sh --kill
 ```
